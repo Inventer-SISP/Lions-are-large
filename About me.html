@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <tittle>Lending page</tittle>
+    <style>
+       body{
+        text-align: center;
+       }
+       nav{
+        color: aqua;
+        padding: 10px;
+       }
+       ul{
+            margin: 30px;
+            padding: 50px;
+            overflow: hidden;
+        }
+        li{
+            float:botton ;
+        }
+        li{
+display: block;
+        }
+        li a:hover{
+            background-color: rgb(226, 43, 43);
+        }
+    </style>
+</head>
+<body>
+   <nav>
+    <ul>
+        <li><a herf="https://www.amazon.com"> home</a></li>
+    
+    
+    <li><a herf="https://scratch.mit.edu
+"> About</a></li>
+    
+    <li><a herf="https://www.hamleys.com
+    "> contects</a></li>
+    </ul>
+    </nav>
+    <h2>interesting information</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqEgzMgLd6EF_Ou_4KBrGiu-V71ybGpJNA9Q&s" Alt="tiger" hight="200"width="300">
+    <button onclick="tiger()">Read morel</button>
+    <p id="tiger-info"></p>
+
+    <img src="https://cdn.mos.cms.futurecdn.net/rQHdf9oJaRJ6HY9UcBa4zV-261-80.jpg" Alt="tiger"
+    hight="200" width="300">
+<button onclick="lion()">Read morel</button>
+<p id="lion-info"></p>
+<script>
+    function tiger () {
+        document.getElementById("tiger-info")
+        .innerHTML="Tigers are the largest cats, known for their unique striped coats that serve as camouflage. They are solitary and territorial apex predators that hunt large prey like deer and wild pigs. Unlike most cats, tigers are strong swimmers and enjoy water, and they have a unique chuffing sound for friendly greetings. Sadly, tigers are endangered, with their survival threatened by habitat destruction and poaching";
+    }
+      function lion() {
+            document.getElementById("lion-info")
+            .innerHTML = "Lions are large, social cats found in Africa and India, living in groups called prides that typically include related females, their cubs, and a few adult males. The females do most of the hunting, while the males protect the territory. They are known for their powerful roars, which can be heard from miles away, and for resting for up to 20 hours a day. ";
+        }
+</script>
+</body>
+</html>
